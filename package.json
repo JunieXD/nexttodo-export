@@ -1,0 +1,19 @@
+{
+  "name": "nexttodo-export",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nexttodo-plugin dev",
+    "build": "tsc && nexttodo-plugin build",
+    "check": "nexttodo-plugin check",
+    "test": "TZ=Asia/Shanghai node --test test/export.test.ts"
+  },
+  "dependencies": {
+    "fflate": "^0.8.2"
+  },
+  "devDependencies": {
+    "@nexttodo/plugin": "^1.8.0",
+    "typescript": "^6.0.3",
+    "vite": "^8.3.5"
+  }
+}

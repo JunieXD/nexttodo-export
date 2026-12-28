@@ -1,0 +1,115 @@
+/* Cards one under another, no wider than 720 in the middle. */
+body {
+  margin: 0;
+}
+
+#page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 8px 0 24px;
+}
+
+.pad {
+  padding: 10px var(--nt-space);
+}
+
+.pad > input,
+.pad > nt-segmented {
+  display: flex;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.presets {
+  margin: 0 max(var(--nt-card-margin), 16px) 4px;
+}
+
+.pair {
+  display: inline-flex;
+  gap: 8px;
+}
+
+.days {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  padding-top: 0;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  margin: 16px max(var(--nt-card-margin), 16px) 0;
+}
+
+.tree nt-row {
+  padding-left: calc(var(--depth, 0) * 20px);
+}
+
+.tree nt-glyph {
+  margin-right: 8px;
+  vertical-align: -3px;
+}
+
+.move {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--nt-text-variant);
+}
+
+.move:disabled {
+  opacity: .3;
+}
+
+/* The rows as a spreadsheet has them, scrolled sideways by itself. */
+.sheet {
+  overflow: auto;
+  max-height: 420px;
+}
+
+table {
+  border-collapse: collapse;
+  font-size: 13px;
+  user-select: text;
+}
+
+th,
+td {
+  max-width: 260px;
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--nt-outline-variant);
+  overflow: hidden;
+  text-align: left;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+th {
+  position: sticky;
+  top: 0;
+  background: var(--nt-surface-container);
+  font-weight: 600;
+}
+
+pre {
+  max-height: 420px;
+  margin: 0;
+  padding: 12px var(--nt-space);
+  overflow: auto;
+  font: 13px/1.6 var(--nt-font);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  user-select: text;
+}

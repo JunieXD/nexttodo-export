@@ -1,0 +1,13 @@
+{
+  "name": { "zh": "导出事项", "en": "Task export" },
+  "description": { "zh": "把筛选出的事项导出为 Excel、CSV、Markdown、纯文本或 JSON", "en": "Export the tasks you pick to Excel, CSV, Markdown, text or JSON" },
+  "author": { "name": "NextTodo" },
+  "version": "1.0.0",
+  "api": "1.5",
+  "categories": ["tool"],
+  "icon": "icon.svg",
+  "screens": ["phone", "computer"],
+  "screenshots": ["screenshot.png"],
+  "permissions": ["read"],
+  "pages": [{ "id": "export", "title": { "zh": "导出事项", "en": "Task export" }, "icon": "icon.svg", "file": "index.html" }]
+}
